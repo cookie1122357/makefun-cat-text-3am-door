@@ -15,6 +15,7 @@ def validate(text):
 
 
 def run():
+    # Final check before writing: cat voice, 100 of 120 characters.
     validate(ENTRY)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(ENTRY)
